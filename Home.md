@@ -25,14 +25,4 @@ Welcome to the web locks-bootstrap-date-entry-presentation wiki!
         visibility: visible;
       }
     </style>
-  </head>
-  <body>
-    <iframe id="backgroundImage"
-        src="chrome-untrusted://new-tab-page/custom_background_image?url=https%3A%2F%2Flh3.googleusercontent.com%2Fproxy%2FFWOBAVfQYasxV3KURX1VVKem1yOC2iazWAb8csOmqCDwI1CCzAA1zCpnAxR-wL2rbfZNcRHbI5b-SZfLASmF7uhJnzrksBWougEGlkw_-4U%3Dw3840-h2160-p-k-no-nd-mv">
-    </iframe>
-    <ntp-app></ntp-app>
-    <script type="module" src="new_tab_page.js"></script>
-    <link rel="stylesheet" href="chrome://resources/css/text_defaults_md.css">
-    <link rel="stylesheet" href="shared_vars.css">
-  </body>
-</html>`
+ 
